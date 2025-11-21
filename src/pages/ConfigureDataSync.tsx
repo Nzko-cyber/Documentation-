@@ -44,7 +44,7 @@ export const ConfigureDataSync: React.FC = () => {
         Once the sync is created,you automatically will redirect to sync configuration page where you can set your sync.
       </p>
       <div className="my-6">
-        <img src="../../assets/E4.png" alt="Open Build Details" className="border border-gray-300 rounded-lg shadow-sm w-full" />
+        <img src="../../assets/dd1.png" alt="Open Build Details" className="border border-gray-300 rounded-lg shadow-sm w-full" />
       </div>
 
       <h3 className="text-lg font-semibold mt-6 mb-3">Step 5: Configure Sync Schedule</h3>
@@ -56,12 +56,12 @@ export const ConfigureDataSync: React.FC = () => {
         <li><strong>Scheduled:</strong> Set up automatic syncs at specified intervals</li>
       </ul>
       <div className="my-6">
-        <img src="../../assets/e5.png" alt="Configure Sync Schedule" className="border border-gray-300 rounded-lg shadow-sm w-full" />
+        <img src="../../assets/dd2.png" alt="Configure Sync Schedule" className="border border-gray-300 rounded-lg shadow-sm w-full" />
       </div>
 
       <p className="mb-4">Click the <strong>Save</strong> button to confirm your sync configuration.</p>
       <div className="my-6">
-        <img src="../../assets/e6.png" alt="Save Sync Configuration" className="border border-gray-300 rounded-lg shadow-sm w-full" />
+        <img src="../../assets/ddr3.png" alt="Save Sync Configuration" className="border border-gray-300 rounded-lg shadow-sm w-full" />
       </div>
 
       <p className="p-4 bg-blue-50 border border-blue-200 rounded-lg mb-4">
